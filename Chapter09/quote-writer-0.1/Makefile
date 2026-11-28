@@ -1,8 +1,8 @@
 -include Makefile.overrides
 -include ../../env
 
-IMAGE ?= muhammadhashim24/quote-writer:0.1
-FULL_IMAGE_TAG = "$(IMAGE)"
+IMAGE ?= quote-writer:0.1
+FULL_IMAGE_TAG = "${PREFIX}${IMAGE}"
 
 all: gen push
 
