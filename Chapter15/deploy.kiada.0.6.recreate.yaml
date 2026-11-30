@@ -54,7 +54,7 @@ spec:
             path: /healthz/ready
             scheme: HTTP
       - name: envoy
-        image: envoyproxy/envoy:v1.31-latest
+        image: muhammadhashim24/envoy:v1.31-latest
         command: [ "envoy", "-c", "/etc/config/envoy.yaml" ]
         volumeMounts:
         - name: etc-envoy

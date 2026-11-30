@@ -1,5 +1,5 @@
 -include ../../Makefile.overrides
-override PREFIX := muhammadhashim24/
+
 HOST ?= localhost
 PORT ?= 8080
 
